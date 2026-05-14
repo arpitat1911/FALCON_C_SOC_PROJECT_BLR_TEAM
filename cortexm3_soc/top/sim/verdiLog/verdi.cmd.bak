@@ -1,0 +1,9 @@
+simSetSimulator "-vcssv" -exec \
+           "/remote/vgvips1/globaluser/arpitat/c_soc_prj4/FALCON-C-SoC-PROJECT/cortexm3_soc/top/sim/simv" \
+           -args "+UVM_TESTNAME=ahb_base_test"
+debImport "-dbdir" \
+          "/remote/vgvips1/globaluser/arpitat/c_soc_prj4/FALCON-C-SoC-PROJECT/cortexm3_soc/top/sim/simv.daidir"
+debLoadSimResult \
+           /remote/vgvips1/globaluser/arpitat/c_soc_prj4/FALCON-C-SoC-PROJECT/cortexm3_soc/top/sim/test_top.fsdb
+wvCreateWindow
+debExit

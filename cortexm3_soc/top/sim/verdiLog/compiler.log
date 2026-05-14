@@ -1,0 +1,4 @@
+*design* DebussyLib (btIdent Verdi_Q-2020.03)
+Command arguments:  -elab  /remote/vgvips1/globaluser/arpitat/c_soc_prj4/FALCON-C-SoC-PROJECT/cortexm3_soc/top/sim/simv.daidir/kdb.elab++  +UVM_TESTNAME=ahb_base_test 
+*design* DebussyLib (btIdent Verdi_Q-2020.03)
+Total	0 error(s),   0 warning(s)
